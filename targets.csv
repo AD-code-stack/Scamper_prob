@@ -1,0 +1,4 @@
+# Example target IP addresses for traceroute collection
+# One IP per line, empty lines and comments are ignored
+220.181.111.232
+8.8.8.8
